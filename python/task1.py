@@ -11,3 +11,4 @@ print("blood_group          :   "+blood_group)
 print("phone_number         :   "+phone_number)
 print("place                :   "+place)
 print("_"*50)
+ 

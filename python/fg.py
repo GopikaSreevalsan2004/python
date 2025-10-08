@@ -1,0 +1,10 @@
+from os import *
+print(getcwd())
+print(listdir())
+# makedirs("Stories")
+# remove("Stories")
+# removedirs("Story/Take it easy")
+# remove("Story")
+# rename("error.py","ss.py")
+print(path.exists("task1.py"))
+# print(dir())
